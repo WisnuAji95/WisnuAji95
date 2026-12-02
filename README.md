@@ -29,7 +29,7 @@ I believe good code does more than run: it should be clean, well structured, and
 | **Student Data System** | Manages student records on campus, including entering and maintaining student GPA data. | `Laravel` `MySQL` |
 | **Scalable MySQL Schema for E-Learning** | A structured schema optimized for concurrent traffic on an online learning platform. Also published as a research paper. | `MySQL` `Database Design` `Performance Tuning` |
 
-More work is available on my [portfolio](https://portofolio-wisnu-chi.vercel.app/).
+Some project repositories are private. If you'd like to know more about how any of them were built, feel free to [get in touch](mailto:wisnuajah141@gmail.com). More work is available on my [portfolio](https://portofolio-wisnu-chi.vercel.app/).
 
 ## Experience
 
