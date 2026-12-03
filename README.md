@@ -38,5 +38,5 @@ Some project repositories are private. If you'd like to know more about how any 
 - **Informatics Engineering Student**, Universitas Al-Ghifari (2023 - Present)<br>Studying software development, data structures, database management, and object-oriented programming.
 
 <p align="center">
-  <img src="./assets/footer.svg" width="100%" alt="Let's stay in touch">
+  <img src="./assets/footer.svg" width="100%" alt="Next stop: collaboration">
 </p>
