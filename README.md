@@ -15,6 +15,10 @@ I'm an Informatics Engineering student at Universitas Al-Ghifari, focused on web
 
 I believe good code does more than run: it should be clean, well structured, and fast. Outside of web development, I also explore game development with Unity and Roblox Studio.
 
+<p align="center">
+  <img src="./assets/about-strip.svg" width="100%" alt="Studying Informatics at Universitas Al-Ghifari. Focus on fullstack web and databases. Published a research paper in JIEAT.">
+</p>
+
 ## Tech Stack
 
 <p align="center">
@@ -31,7 +35,11 @@ I believe good code does more than run: it should be clean, well structured, and
 
 Some project repositories are private. If you'd like to know more about how any of them were built, feel free to [get in touch](mailto:wisnuajah141@gmail.com). More work is available on my [portfolio](https://portofolio-wisnu-chi.vercel.app/).
 
+## Journey
 
+<p align="center">
+  <img src="./assets/journey.svg" width="100%" alt="Journey: Informatics student at Universitas Al-Ghifari (2023 - present), E-Sports Division Secretary and PSDM member at FORMA / HIMATIF (2025 - 2026), research author at JIEAT (2026)">
+</p>
 
 <p align="center">
   <img src="./assets/footer.svg" width="100%" alt="Next stop: collaboration">
