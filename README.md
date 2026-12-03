@@ -23,13 +23,15 @@ I believe good code does more than run: it should be clean, well structured, and
 
 ## Featured Projects
 
-| Project | Description | Stack |
-| --- | --- | --- |
-| **Student Assistant Data Management System** | Manages campus lab assistant data with dynamic search, schedule management, and real-time database synchronization. | `PHP` `MariaDB` `Tailwind CSS` `JavaScript` |
-| **Student Data System** | Manages student records on campus, including entering and maintaining student GPA data. | `Laravel` `MySQL` |
-| **Scalable MySQL Schema for E-Learning** | A structured schema optimized for concurrent traffic on an online learning platform. Also published as a research paper. | `MySQL` `Database Design` `Performance Tuning` |
+<a href="https://portofolio-wisnu-chi.vercel.app/"><img src="./assets/project-01.svg" width="100%" alt="Student Assistant Data Management System"></a>
+
+<a href="https://portofolio-wisnu-chi.vercel.app/"><img src="./assets/project-02.svg" width="100%" alt="Student Data System"></a>
+
+<a href="https://portofolio-wisnu-chi.vercel.app/"><img src="./assets/project-03.svg" width="100%" alt="Scalable MySQL Schema for E-Learning"></a>
 
 Some project repositories are private. If you'd like to know more about how any of them were built, feel free to [get in touch](mailto:wisnuajah141@gmail.com). More work is available on my [portfolio](https://portofolio-wisnu-chi.vercel.app/).
+
+
 
 <p align="center">
   <img src="./assets/footer.svg" width="100%" alt="Next stop: collaboration">
