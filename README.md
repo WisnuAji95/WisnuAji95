@@ -31,12 +31,6 @@ I believe good code does more than run: it should be clean, well structured, and
 
 Some project repositories are private. If you'd like to know more about how any of them were built, feel free to [get in touch](mailto:wisnuajah141@gmail.com). More work is available on my [portfolio](https://portofolio-wisnu-chi.vercel.app/).
 
-## Experience
-
-- **Secretary of the E-Sports Division and PSDM Member**, FORMA / HIMATIF (2025 - 2026)<br>Handled administration and community records, and coordinated tournaments and team scrims.
-- **Author, Database Schema Research**, JIEAT (2026)<br>Wrote a scientific paper on designing a scalable MySQL schema for online learning applications.
-- **Informatics Engineering Student**, Universitas Al-Ghifari (2023 - Present)<br>Studying software development, data structures, database management, and object-oriented programming.
-
 <p align="center">
   <img src="./assets/footer.svg" width="100%" alt="Next stop: collaboration">
 </p>
